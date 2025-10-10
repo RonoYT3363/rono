@@ -37,10 +37,10 @@
     </div>
 
     <!-- 選択肢ボタンのコンテナ -->
-    <div id="options-container" class="space-y-4 w-full">
-        <button id="option1-btn" class="option-btn bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-4 px-6 rounded-full w-full transition duration-300 transform btn-active-scale shadow-md">選択肢 1</button>
-        <button id="option2-btn" class="option-btn bg-purple-500 hover:bg-purple-600 text-white font-bold py-4 px-6 rounded-full w-full transition duration-300 transform btn-active-scale shadow-md">選択肢 2</button>
-    </div>
+    <div id="options-container" class="flex gap-4 w-full">
+  <button id="option1-btn" class="option-btn flex-1 bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-4 px-6 rounded-full transition duration-300 transform btn-active-scale shadow-md">選択肢 1</button>
+  <button id="option2-btn" class="option-btn flex-1 bg-purple-500 hover:bg-purple-600 text-white font-bold py-4 px-6 rounded-full transition duration-300 transform btn-active-scale shadow-md">選択肢 2</button>
+</div>    </div>
 
     <!-- 結果表示と再診断ボタンのコンテナ -->
     <div id="result-container" class="hidden flex-col items-center mt-8">
@@ -211,6 +211,6 @@
     currentNode = buildTree();
     displayCurrentNode();
 </script>
-
+<body style="background-color: #e3f2fd;">
 </body>
 </html>
